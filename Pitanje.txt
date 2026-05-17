@@ -1,0 +1,2 @@
+Odgovor na pitanje iz zadatka:
+sudo ss -tulnp | grep sshd
